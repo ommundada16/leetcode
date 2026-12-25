@@ -5,22 +5,12 @@
 #         self.next = next
 class Solution:
     def isPalindrome(self, head: ListNode | None) -> bool:
-        curr = head
-        string = ""
+        values = []
 
-        while curr is not None:
-            string += str(curr.val)
-            curr = curr.next
+        while head:
+            values.append(head.val)
+            head = head.next
 
-        i = 0 
-        j = len(string)-1
-
-        while i < j:
-
-            if string[i] != string[j]:
-                return False
-            i += 1
-            j -= 1
-
-        return True
+        return values == values[::-1]
+       
         
