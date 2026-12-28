@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ommundada16/leetcode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/ommundada16/leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/ommundada16/leetcode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/ommundada16/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ommundada16/leetcode/tree/master/0242-valid-anagram) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ommundada16/leetcode/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/ommundada16/leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/ommundada16/leetcode/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ommundada16/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -164,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ommundada16/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ommundada16/leetcode/tree/master/0142-linked-list-cycle-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ommundada16/leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
