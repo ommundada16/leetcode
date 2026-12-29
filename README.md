@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ommundada16/leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/ommundada16/leetcode/tree/master/0383-ransom-note) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ommundada16/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2390-removing-stars-from-a-string](https://github.com/ommundada16/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/ommundada16/leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/ommundada16/leetcode/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ommundada16/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2390-removing-stars-from-a-string](https://github.com/ommundada16/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -170,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ommundada16/leetcode/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/ommundada16/leetcode/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
